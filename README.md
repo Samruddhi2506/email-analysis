@@ -1,7 +1,7 @@
 # Phishing Analysis: Deconstructing a Fake Microsoft Security Alert
 
 **Author:** Samruddhi Raybhoge  
-**Original Article:** [Read on Medium](https://medium.com) *(Insert your Medium article URL here)*
+**Original Article:** [Read on Medium](https://medium.com/@samruddhi.raybhoge/phishing-analysis-deconstructing-a-fake-microsoft-security-alert-3967baac3178)
 
 ---
 
