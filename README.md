@@ -89,4 +89,4 @@ SPF (Sender Policy Framework): Failed. IP 89.144.44.42 is not listed in the SPF 
 
 * **Inspect Raw Headers Before Interacting:** Verify domain alignment across From, Return-Path, and Reply-To headers during SOC triage.
 
-<img src="images/email.png" width="450" height="300">
+<img src="images/email.png" width="450" height="300">                               
